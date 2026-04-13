@@ -135,6 +135,7 @@
   textarea::placeholder { color: var(--muted); }
 
   .output-text { flex: 1; font-size: 15px; line-height: 1.7; color: var(--text); white-space: pre-wrap; word-break: break-word; min-height: 140px; }
+  .output-text.placeholder { color: var(--muted); font-style: italic; font-size: 13px; }
   .output-text.thinking { color: var(--muted); font-style: italic; font-size: 13px; }
 
   .action-bar {
@@ -269,7 +270,7 @@
       </div>
       <div class="pane">
         <div class="pane-label">翻訳結果</div>
-        <div class="output-text" id="outputText" style="font-size:13px;font-style:italic;">翻訳結果がここに表示されます</div>
+        <div class="output-text placeholder" id="outputText">翻訳結果がここに表示されます</div>
       </div>
     </div>
 
